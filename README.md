@@ -28,11 +28,11 @@ I normally install my whole game with [App Recipes](https://github.com/Jorl17/ap
 
 ## How it works
 
-**The decorations.** They are ordinary buildings on the map, placed by the map files of Open San Andreas. To hide them, we clear two flags of each one, "visible" and "has collision". To show them, we set the flags back to what they were. The game creates and removes buildings while you move, so we search the lists again every 120 frames.
+**The decorations.** They are ordinary buildings on the map, placed by the map files of [Open San Andreas](https://libertycity.net/files/gta-san-andreas/97979-open-san-andreas-interiors-in-the-style.html). To hide them, we clear two flags of each one, "visible" and "has collision". To show them, we set the flags back to what they were. The game creates and removes buildings while you move, so we search the lists again every 120 frames.
 
-**The villa in Mulholland.** Open San Andreas also moves furniture there to make room for the tree, and a toy train drives around it with a sound. We put the furniture back and stop the train. For this we change data inside `OSAScripts.asi`, so we do it only in the build that is listed above. With another build, the decorations are still hidden, but the furniture and the train stay as they are.
+**The villa in Mulholland.** [Open San Andreas](https://libertycity.net/files/gta-san-andreas/97979-open-san-andreas-interiors-in-the-style.html) also moves furniture there to make room for the tree, and a toy train drives around it with a sound. We put the furniture back and stop the train. For this we change data inside `OSAScripts.asi`, so we do it only in the build that is listed above. With another build, the decorations are still hidden, but the furniture and the train stay as they are.
 
-A plugin that changes our settings while the game runs can call the exported function `AppRecipes_ReadSettings` afterwards.
+A plugin that changes our settings while the game runs, such as [Settings Menu](https://github.com/Jorl17/gtasa-settings-menu), can call the exported function `AppRecipes_ReadSettings` afterwards.
 
 ### Addresses in gta_sa.exe 1.0 US
 
@@ -56,7 +56,7 @@ The offsets count from the start of the loaded file:
 
 ## Build and tests
 
-Put the `bin` folder of llvm-mingw in `PATH` and run this in a shell such as Git Bash:
+Put the `bin` folder of [llvm-mingw](https://github.com/mstorsjo/llvm-mingw) in `PATH` and run this in a shell such as [Git Bash](https://git-scm.com/downloads):
 
     sh build.sh
 
