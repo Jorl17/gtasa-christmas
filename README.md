@@ -60,7 +60,7 @@ Put the `bin` folder of [llvm-mingw](https://github.com/mstorsjo/llvm-mingw) in 
 
     sh build.sh
 
-The test hides and shows decorations in small copies of the lists. It needs no other files:
+The test hides and shows decorations in small copies of the lists. No other files are necessary:
 
     test_christmas.exe
 
